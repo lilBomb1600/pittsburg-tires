@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@theme {
+  --color-asphalt: #17191d;
+  --color-asphalt-light: #21242a;
+  --color-asphalt-lighter: #2c3038;
+  --color-steel: #8b93a1;
+  --color-steel-dark: #5c6470;
+  --color-chalk: #f4f5f7;
+  --color-yellow: #f5c518;
+  --color-yellow-dark: #d9ac0a;
+  --color-warn: #e0483e;
+
+  --font-display: var(--font-oswald);
+  --font-body: var(--font-plex);
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 6.5rem;
+}
+
+body {
+  background: var(--color-asphalt);
+  color: var(--color-chalk);
+  font-family: var(--font-body);
+}
+
+.font-display {
+  font-family: var(--font-display);
+  letter-spacing: 0.01em;
+}
+
+.diagonal-top {
+  clip-path: polygon(0 3vw, 100% 0, 100% 100%, 0 100%);
+}
+
+.diagonal-bottom {
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - 3vw), 0 100%);
+}
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  animation: marquee 45s linear infinite;
+}
+
+.hazard-stripes {
+  background-image: repeating-linear-gradient(
+    135deg,
+    var(--color-yellow) 0px,
+    var(--color-yellow) 14px,
+    var(--color-asphalt) 14px,
+    var(--color-asphalt) 28px
+  );
+}
+
+.tread-pattern {
+  background-image: repeating-linear-gradient(
+      135deg,
+      rgba(245, 197, 24, 0.5) 0px,
+      rgba(245, 197, 24, 0.5) 3px,
+      transparent 3px,
+      transparent 22px
+    ),
+    repeating-linear-gradient(
+      45deg,
+      rgba(245, 197, 24, 0.5) 0px,
+      rgba(245, 197, 24, 0.5) 3px,
+      transparent 3px,
+      transparent 22px
+    );
+}

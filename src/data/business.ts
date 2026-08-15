@@ -1,0 +1,31 @@
+export const business = {
+  name: "Pittsburg Tires And Wheels",
+  shortName: "Pittsburg Tires",
+  tagline: "New & Used Tires. Honest Prices. No Appointment Needed.",
+  category: "Tire Shop",
+  description:
+    "Our qualified, experienced technicians take care of your vehicle's tire and wheel needs — new & used tires, custom wheels, wheel alignments, and brake replacements. Flat repairs, rotations, mounting, balancing, and installations, done right, done fast.",
+  phone: "(925) 267-9199",
+  phoneHref: "tel:+19252679199",
+  address: {
+    line1: "2145 Railroad Ave #60F",
+    line2: "Pittsburg, CA 94565",
+    full: "2145 Railroad Ave #60F, Pittsburg, CA 94565",
+  },
+  mapsHref: "https://www.google.com/maps/search/?api=1&query=2145+Railroad+Ave+%2360F+Pittsburg+CA+94565",
+  mapsEmbedSrc: "https://maps.google.com/maps?q=2145%20Railroad%20Ave%20%2360F%2C%20Pittsburg%2C%20CA%2094565&output=embed",
+  rating: 4.7,
+  reviewCount: 91,
+  reviewSource: "Google",
+  hours: [
+    { day: "Monday", hours: "9:00 AM – 6:00 PM" },
+    { day: "Tuesday", hours: "9:00 AM – 6:00 PM" },
+    { day: "Wednesday", hours: "9:00 AM – 6:00 PM" },
+    { day: "Thursday", hours: "9:00 AM – 6:00 PM" },
+    { day: "Friday", hours: "9:00 AM – 6:00 PM" },
+    { day: "Saturday", hours: "9:00 AM – 6:00 PM" },
+    { day: "Sunday", hours: "9:00 AM – 6:00 PM" },
+  ],
+  hoursNote: "Open 7 days a week, including holidays.",
+  appointments: "Walk-ins welcome. Appointments available.",
+} as const;
