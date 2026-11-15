@@ -1,13 +1,11 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo/metadata";
+import { pageCopy } from "@/lib/seo/copy";
 import { CircleDot, Crosshair, Disc2, Disc3, Gauge, Phone, Wrench } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 import { business } from "@/data/business";
 import { services } from "@/data/services";
 
-export const metadata: Metadata = {
-  title: "Services | Pittsburg Tires And Wheels",
-  description: "New & used tires, custom wheels, alignments, brakes, and more — Pittsburg Tires And Wheels.",
-};
+export const metadata = pageMetadata(pageCopy.services);
 
 const iconMap = { tire: Disc3, wheel: CircleDot, align: Crosshair, brake: Disc2, gauge: Gauge, wrench: Wrench };
 
